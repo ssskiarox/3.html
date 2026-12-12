@@ -1,1 +1,22 @@
+<html>
+<head>
+    <title>Text Formatting</title>
+</head>
+<body>
 
+    <h1>HTML Text Formatting</h1>
+
+    <p>This is a normal paragraph.</p>
+
+    <p><b>This text is bold.</b></p>
+
+    <p><i>This text is italic.</i></p>
+
+    <p><u>This text is underlined.</u></p>
+
+    <p>Mathematical expression: X<sup>2</sup></p>
+
+    <p>Chemical formula: H<sub>2</sub>O</p>
+
+</body>
+</html>

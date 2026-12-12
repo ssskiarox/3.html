@@ -1,1 +1,33 @@
 
+<html>
+<head>
+    <title>Internal CSS</title>
+
+    <style>
+
+        body {
+            background-color: lightblue;
+        }
+
+        h1 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        p {
+            color: green;
+            font-size: 20px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <h1>Welcome to My Web Page</h1>
+
+    <p>This web page uses internal CSS.</p>
+
+    <p>CSS is used to style HTML elements.</p>
+
+</body>
+</html>

@@ -1,1 +1,18 @@
 
+<html>
+<head>
+    <title>External CSS</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <h1>Welcome to External CSS</h1>
+
+    <p>This web page is styled using an external CSS file.</p>
+
+    <h2>HTML and CSS</h2>
+
+</body>
+</html>
